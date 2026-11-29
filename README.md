@@ -6,7 +6,7 @@ Connect **Codex (GPT)**, **Claude Code**, and **Gemini CLI** directly to **AutoC
 
 - **3-Day Free Trial (72h):** Full functionality unlocked immediately with no serial key required.
 - **Offline PC HWID Lifetime License ($49):** Zero monthly subscriptions, zero cloud relay.
-  - Buy Lifetime License Key: https://ontech.bytesell.app/products/autocadagent-v0-2-0-122-ai-cad-tools-for-autocad-2024-codex-claude-code-gemini-cli
+  - Buy Lifetime License Key: https://ontech.bytesell.app/products/autocadagent-v0-2-1-122-ai-cad-tools-for-autocad-2024-codex-claude-code-gemini-cli
 - **Direct Download:** See [Releases v0.2.1](https://github.com/OnTechnologyCo/autocadagent-releases/releases/tag/v0.2.1)
 - **SHA-256 (`AutoCadAgent-v0.2.1-win-x64.zip`):**
   ```
